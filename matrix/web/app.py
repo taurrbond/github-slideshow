@@ -36,7 +36,7 @@ def _validate(model_cls, data: dict):
     try:
         return model_cls(**data).model_dump(exclude_none=True), None
     except ValidationError as e:
-        return None, jsonify({"error": e.errors()}), 422
+        return None, (jsonify({"error": e.errors()}), 422)
 
 
 # ── Dashboard ─────────────────────────────────────────────────────────────────

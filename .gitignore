@@ -1,4 +1,17 @@
+# Jekyll
 _site/
 .sass-cache/
 .jekyll-metadata
 .bundle
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Matrix database (local data, not for version control)
+matrix/matrix.db
+matrix/matrix.db-wal
+matrix/matrix.db-shm
